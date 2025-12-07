@@ -1,0 +1,3 @@
+2025-12-05 18:20:25,189 INFO Course columns after rename: ['Roll', 'register_sem', 'schedule_sem', 'SubjectCode']
+2025-12-05 18:20:25,189 INFO Roll columns after rename: ['roll', 'Name']
+2025-12-05 18:20:25,189 INFO Room columns after rename: ['room no.', 'exam capacity', 'block', 'sparse', 'unnamed: 4', 'unnamed: 5', 'unnamed: 6', 'unnamed: 7', 'unnamed: 8']

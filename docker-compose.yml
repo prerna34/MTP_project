@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  attendance-app:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./:/app
+      - ./photos:/app/photos
+      - ./output_pdfs:/app/output_pdfs
